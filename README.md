@@ -18,4 +18,4 @@ generated revenue, and groups the revenue breakdown by city.
 2. Run the main script:
    ```bash
    python logic.py
-   # Learning Git Branching Like A Pro
+   #  Inside the magic branch

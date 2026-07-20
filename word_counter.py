@@ -7,6 +7,7 @@ if not os.path.isfile(file_path):
 else:
     with open(file_path,"r") as file:
         text_content = file.read().strip()
+        # Testing git commit workflow
     if not text_content:
         print("File is empty")
     else:
